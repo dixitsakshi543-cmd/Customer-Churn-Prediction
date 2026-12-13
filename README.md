@@ -98,7 +98,7 @@ Customer-Churn-Prediction/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/dixitsakshi543-cmd/Customer-Churn-Prediction.git
 ```
 
 ### 2. Navigate to the Project Directory
@@ -123,5 +123,7 @@ streamlit run app.py
 This project demonstrates the application of Machine Learning in identifying customers who may discontinue a service. It combines data analysis, preprocessing, model comparison, and an interactive web application to support customer retention analysis.
 
 ---
+
+**GitHub Repository:** https://github.com/dixitsakshi543-cmd/Customer-Churn-Prediction
 
 **Developed using Python, Machine Learning, and Streamlit.**
